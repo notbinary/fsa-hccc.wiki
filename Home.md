@@ -10,7 +10,7 @@ You need to conduct a Discovery for this service to determine whether there is e
 
 This will focus on creation of a Service Blueprint to show the bigger picture of how the service is operating and where the pain points lie, before investing in any technology solutions.
 
-## Service
+## Helpline Service
 
 The Helpline team consist of a core team of three who are based in London and handle incoming emails and telephone calls from food business owners (FBO's) and consumers on a range of topics including;
 
@@ -20,7 +20,7 @@ The Helpline team consist of a core team of three who are based in London and ha
 - consumers (foreign objects in food)
 - food labelling (food labelling and general labelling)
 
-The helpline team operate Mon - Fri 9am to 5pm and, at busy times when call volumes increase above expected levels, work alongside a York based support team of 9 who also handle inbound calls.
+The helpline team operate Mon - Fri 9am to 5pm and, at busy times when call volumes increase above expected levels, work alongside a York based support team of 9 who also handle inbound calls. The telephone number provide to members of the public is 0330 332 7149 and can be found on https://www.food.gov.uk/. 
 
 When a call is received, the Helpline team establish who is calling and the reason for the call before providing a response to the enquiry. Where enquiries cannot be answered by the core helpline team, either due to not knowing the relevant information or where an enquiry does not have an existing response provided by a Policy team, then enquiries are passed to the appropriate support team to provide a response. This could be Policy teams, Private Office, External Comm's team etc.
 
