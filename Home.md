@@ -6,7 +6,7 @@
 
 The Corporate Service Unit (CSU) run a Helpline and Customer Contact Centre for the FSA for both internal and external customers. The service does not current have a tool to support their phone calls and email correspondence and ways of working.
 
-You need to conduct a Discovery for this service to determine whether there is evidence for introducing a tool (such as a CRM) to add significant enhancements to the customers of the service.
+We will conduct a Discovery for this service to determine whether there is evidence for introducing a tool (such as a CRM) to add significant enhancements to the customers of the service.
 
 This will focus on creation of a Service Blueprint to show the bigger picture of how the service is operating and where the pain points lie, before investing in any technology solutions.
 
