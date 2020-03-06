@@ -2,7 +2,7 @@ Working in the open is important for many reasons. Our model is to have collabor
 
 We write project #weeknotes to think out loud, to share our learnings with our clients (and our own teams) and to contribute to the wider digital government community. They are open by nature and collaborative by design but they have some rules.
 
-##The rules
+## The rules
 1. Stay in your lane. Project weeknotes should be focused on the project not anything else interesting that may or may not have happened. In-jokes are out.
 2. Keep them conversational and friendly but professional. A good discipline is to write them as if for an audience of one stakeholder rather than a vague 'public'.
 3. Don't name individuals without their permission. Just because we favour working in the open doesn't mean everybody does.
