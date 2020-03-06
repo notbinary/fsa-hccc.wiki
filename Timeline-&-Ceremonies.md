@@ -1,25 +1,21 @@
 # Timeline
 ## Start
-DD MM YYYY
+24 02 2020
 ## Duration
-X weeks
+5 weeks
 ## End
-DD MM YYYY
+27 03 2020
 ## Sprint cycles
-Weekly / Fortnightly
+Weekly
 
 # Ceremonies
 ## Daily stand-up
-Weekdays, HH:MM - HH:MM
-
-@ ...
+Weekdays, 09:30 - 09:50
 
 ## Show & tell
-Thursday, HH:MM - HH:MM
-
-@ ...
+Every Wednesday, 12:00 - 12:30
 
 ## Retrospective & sprint planning
-Thursday, HH:MM - HH:MM 
+Every Wednesday, 13:30 - 14:30 
 
-@ ...
+Given the different physical locations of stakeholders, these sessions will be remote so an MS Teams link will be provided on each invite by FSA.
