@@ -5,7 +5,7 @@
 - [Problem statement, hypothesis & goals](Problem-statement,-hypothesis-&-goals)
 - [Team](Team)
 - [Principles](Principles)
-- [Working open](Working-open)
+- [Working in the open](Working-in-the-open)
 - [Week notes](Week-notes)
 - [Show & tells](Show-&-tells)
 - [Retrospectives](Retrospectives)
