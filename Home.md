@@ -1,14 +1,35 @@
-# Service Title
+# Helpline & Customer Contact Discovery
 
 <img src="https://github.com/notbinary/discovery-template/blob/master/Assets/DiscoveryLogo.png" width=120px/>
 
-## Welcome!
+## Why are we here?
 
-This wiki contains documentation describing the [ ... ] Service. It is intended to be a place where the squad (team) can keep track of progress and document their findings from the discovery, and extend into the full lifecycle of the service if it progresses to Alpha (and beyond). It is also intended to be a 'homepage' where the squad can signpost to data and information that exists elsewhere.
+The Corporate Service Unit (CSU) run a Helpline and Customer Contact Centre for the FSA for both internal and external customers. The service does not current have a tool to support their phone calls and email correspondence and ways of working.
+
+You need to conduct a Discovery for this service to determine whether there is evidence for introducing a tool (such as a CRM) to add significant enhancements to the customers of the service.
+
+This will focus on creation of a Service Blueprint to show the bigger picture of how the service is operating and where the pain points lie, before investing in any technology solutions.
 
 ## Service
 
-[Insert a brief overview of the service]
+The Helpline team consist of a core team of three who are based in London and handle incoming emails and telephone calls from food business owners (FBO's) and consumers on a range of topics including;
+
+- imports
+- hygiene ratings
+- business start ups
+- consumers (foreign objects in food)
+- food labelling (food labelling and general labelling)
+
+The helpline team operate Mon - Fri 9am to 5pm and, at busy times when call volumes increase above expected levels, work alongside a York based support team of 9 who also handle inbound calls.
+
+When a call is received, the Helpline team establish who is calling and the reason for the call before providing a response to the enquiry. Where enquiries cannot be answered by the core helpline team, either due to not knowing the relevant information or where an enquiry does not have an existing response provided by a Policy team, then enquiries are passed to the appropriate support team to provide a response. This could be Policy teams, Private Office, External Comm's team etc.
+
+The standard SLA for responding to these enquiries is 20 days regardless of whether the Helpline team or a supporting team provide the response. 
+
+When a support team responds to the enquiry standard practice is to include the Helpline team on the reply, the purpose of which is two fold; for Helpline to be aware that the enquiry has been responded to and also for the Helpline team to record this information in K2. The Helpline team record each enquiry in K2 and a written record is also created in the event that K2 is unavailable.
+
+Emails are managed via a shared inbox which the entire Helpline team have access to and telephone calls are received using a standard telephone system which utilises the "hunt group" feature to feed calls through to the core Helpline team, as well as the team based in York when call volumes necessitate.
+
 
 [Read more...](Service-overview)
 
@@ -26,19 +47,29 @@ This wiki contains documentation describing the [ ... ] Service. It is intended 
 
 ## Operations
 
-[Insert a brief overview of how the service operates]
+The Helpline team are office based because although access to the shared inbox is possible remotely, team members must be in the office in order to take calls due to limitations of the telephony system.
+
+When enquiries are passed from the Helpline team to any of the support teams, communication and enquiry resolution is managed via email;
 
 [Read more...](Volumes-&-metrics)
 
 ## Technology
 
-[Insert a brief overview of the technology that the service uses]
+The main technology used for the provision of the Helpline service includes;
+
+- office telephone system
+- K2 (for enquiry logging, reports & reminders)
+- Outlook (a shared inbox managed by the Helpline team which correlates to the contact email address provided on the FSA website
 
 [Read more...](Technology-overview)
 
 ## Data
 
-[Insert a brief overview of the data that the service manages and uses]
+Regardless of channel, the following data is captured when an enquiry is received;
+
+- Name, telephone number and email address of the person calling / emailing
+- Details of the enquiry (e.g. allergens, hygiene ratings, how many sinks an FBO requires etc)
+- Enquiry resolution details (e.g. policy information)
 
 [Read more...](Data-assets)
 
