@@ -1,4 +1,4 @@
-## S1:E1 (02/03/2020 - 06/03/2020)
+## Sprint 1 (02/03/2020 - 06/03/2020)
 
 ### This week
 
@@ -22,4 +22,4 @@ We'll be formalising our agile ceremonies, speaking with Andrew (our DDaT repres
 Following which there will be more write up and analysis sessions.
 
 
-## S1:E2 (09/03/2020 - 13/03/2020)
+## Sprint 2 (09/03/2020 - 13/03/2020)
