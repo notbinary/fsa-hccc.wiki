@@ -35,13 +35,16 @@ Emails are managed via a shared inbox which the entire Helpline team have access
 
 ## Policy & legislation
 
-[Insert a brief overview of the policy & legislation that governs the service]
+The predominant consideration relates to GDPR compliance. SAs we understand it, there is currently no process for reviewing and deleting customer data.
 
 [Read more...](Legislation-overview)
 
 ## Users
 
-[Insert a brief overview of the users of the service]
+The main users of the service are;
+
+- consumers 
+- food business owners (FBO's)
 
 [Read more...](User-personas-&-segments)
 
@@ -49,7 +52,10 @@ Emails are managed via a shared inbox which the entire Helpline team have access
 
 The Helpline team are office based because although access to the shared inbox is possible remotely, team members must be in the office in order to take calls due to limitations of the telephony system.
 
-When enquiries are passed from the Helpline team to any of the support teams, communication and enquiry resolution is managed via email;
+Enquiries received via email are copied / pasted into K2 and when handling telephone calls the team writes a summary of the enquiry based on the reason for contact.
+
+When enquiries are passed from the Helpline team to any of the support teams, communication and enquiry resolution is managed via email and, again, responses are copied / pasted into K2.
+
 
 [Read more...](Volumes-&-metrics)
 
