@@ -3,7 +3,7 @@ Asset name            | Description                                   | System(s
 ... | ... | ... | ... | 
 
 
-Number of requests each month:
+**Number of requests each month:**
 Year   Month No
 
 2020   3        282
@@ -37,7 +37,7 @@ Year   Month No
 2019   1        1324
 
 
-Number of requests per topic:
+**Number of requests per topic:**
 
 Year   Month Status No
 
