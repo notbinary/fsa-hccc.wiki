@@ -1,1 +1,4 @@
-...
+The technology used to support the FSA Helpline team has been in place a number of years and is not considered capable of delivering either current or future organisational needs. Whilst the FSA work hard to deliver a high and consistent standard of service to both internal and external customers, current technology does not support the Helpline team in doing so and MI is limited, cumbersome to create and not easily accessible by different stakeholder groups within FSA.
+
+There are a number of individual systems and applications used, each providing specific capabilities that users are required to navigate during the enquiry lifecycle. You can view these here . In general, the helpline service is constrained by fragmented technology offering limited capabilities, either through the inability to meet FSA requirements entirely or through lack of funding / resourcing to develop that technology.
+ 
