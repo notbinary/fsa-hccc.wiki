@@ -1,0 +1,1 @@
+![Uploaded file](uploads/navy-blue-gold.jpeg)
