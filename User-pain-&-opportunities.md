@@ -26,4 +26,30 @@ As a result of this, there is a perception that some enquiries take longer to re
 - Supporting teams, such as Policy, Private Office, External Comm’s etc do not always include Helpline on responses so Helpline do not know the enquiry has been resolved. This also means the response is not added to K2 and results in the Helpline team having to chase other teams
 - The Helpline team are not always provided with the information they require to answer enquiries and when there are incidents or public announcements, information is not provided in a timely enough manner for when calls are received
 
+
+## Communications Team
+
+- Historical: helpline used to be a part of comms - feel that it was easier because there was a connection as the messages were consistent between both
+- Those who contact the helpline want the best service but those who work on the helpline aren’t getting the support that they need from other teams
+- Acknowledge that it is difficult to deal with people (consumers/FBOs) as they expect a lot and comms understand the pressure that the helpline are going through
+- When making an announcement, there is a lot of preparation behind it for several months and “communications via the helpline seems like an afterthought”. The same applies to situations that generate media hysteria.
+- Example 1: CBD is a novel food and has never been registered in the UK - it was announced a few weeks ago that all manufacturers should submit a dossier to say that their food is safe and advised that pregnant people should limit or stop use
+- CBD manufacturers were going to the Helpline following comms but the Helpline didn’t know enough
+- Helpline should have been informed of who they need to speak to in order to efficiently and effectively point people in the right direction but now this is more disjointed 
+- Example 2: Chicken sandwiches that led to death in hospitals generated media hysteria and people contact the Helpline as they are worried however Helpline aren’t as informed 
+- “There’s a lack of connection between teams, which I know is frustrating for them”
+- Helpline contact comms team often (weekly) to ask for advice
+- They send things to us that they shouldn’t send
+- Feel that Helpline could apply more thought to things that come into them i.e. “what does this person want? How can I deal with it?” but also understand that; “They have a tough time and they aren’t properly resourced and they are bearing the brunt of it all...people are very critical of them.”
+- Do not think there is a centralised organisational chart but there are some for teams so if they need something or someone then they have to think it through as there isn’t a full organisational chart
+- Extra work created as a result of departments not always confirming when a customer enquiry has been responded to
+- Helpline enquiries are dealt with as they come in, they are not logged anywhere by comms - 2-3% of work time is used to deal with Helpline enquiries
+- Comms can work remotely as they are geographically spread and they communicate via Skype and Teams
+
+- Enquiry via FSA Comms inbox → allocate to a team member → respond or refer to the correct person/team
+- Email correspondence as it gives time to respond to the query thoughtfully
+- There is no fixed timeframe for responding to an enquiry from the Helpline as it isn’t urgent priority but they do respond to the media within a few hours
+- If a journalist gets in touch via the Helpline then it is prioritised as journalists give you a deadline
+
+
 ## User opportunities
