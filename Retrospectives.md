@@ -5,7 +5,7 @@ A sprint retrospective is a ceremony held by an agile team at the end of each sp
 [FunRetro](https://funretro.io/) is a great tool for disbursed teams.
 
 ## Sprint 1 (02/03/20202 - 06/03/2020)
-No formal sprint retrospective was help this week due to the absence of both of our Product Owners, Chris and Rachel. The Nb team held a team meeting on this and have identified the following;
+No formal sprint retrospective was help this week due to the absence of both of our Product Owners, Chris and Rachel, who were attending a pre-arranged, week long training course. Regardless, the Nb team held a team meeting and have identified the following;
 
 ### Happy
 - productive workshops
