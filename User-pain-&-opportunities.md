@@ -69,4 +69,28 @@ As a result of this, there is a perception that some enquiries take longer to re
 - They don’t know how many phone calls they get, emails are easier to track
 
 
+## Wales - Head of Comms
+
+- Made up of a team of 2 people
+- With new implementation of line and IVR options the team are receiving calls they shouldn’t e.g. calls that should be directed to a team in England
+- Half of calls received daily are for England enquiries (this is being resolved)
+- Enquiries are received via inbound phone calls (70% of all enquiries), email (28%) and post (2%)
+- Helpline email address for Wales team is separate to the England team
+- Remote working is possible
+- Both email and phone enquiries often require a person to speak with an LA so they provide the relevant LA contact details
+- Most enquiries are about food hygiene ratings and inspections
+- Enquiries are mostly made by FBOs followed by consumers 
+- How enquiries are solved: Answer phone → understand the enquiry → redirect to somebody (usually a welsh LA) *if passing on to somebody then contact details are not recorded* → if its a telephone query, details are forwarded by email for a response → query is documented on Wisdom
+- Enquiries are responded to within the 20 day SLA
+- Emails are uploaded to Wisdom (this is their version of a K2 system)
+- Excel spreadsheet is used to record enquiries
+- Enquiries recorded on Wisdom have Personal Identifiable Information (PII) while telephone calls do not include PII
+- Tools used to deal with enquiries are the telephone system, email, the FSA website, Excel, Wisdom
+- Fielding and responding to enquiries that shouldn’t come through to the Welsh team is working well
+- In contact with English helpline team daily to confirm response has happened or to request the English team to respond and this is working well
+- Sometimes callers wait a while for their call to be answered
+- Consumers are selecting the incorrect IVR option
+- Team haven’t seen any MI information since the introduction of the new telephone number
+
+
 ## User opportunities
