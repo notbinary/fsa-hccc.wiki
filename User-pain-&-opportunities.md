@@ -52,4 +52,21 @@ As a result of this, there is a perception that some enquiries take longer to re
 - If a journalist gets in touch via the Helpline then it is prioritised as journalists give you a deadline
 
 
+## Northern Ireland - Head of Comms
+
+- Since new system is there there are not as many calls
+- Mainly work from the office but have the tools to work from home
+- Sometimes the Comms team cover for the Helpline
+- They are not strictly following the 20 day SLA but this works fine as they often deal with enquiries that day or within a couple of days as it usually just takes message to be pass through and then make sure the query has been dealt with
+- Team has a shared inbox that they all log in to
+- Most enquiries are primarily from consumers followed by FBOs
+- General consumer concerns which are generally directed to LA
+- 2 year retention policy for data
+- Use a system called Wisdom to record enquiries but not every query is recorded there
+- They record things in a local folder in an email box
+- Positive side is that they have support from the account team to share the load so can scale up if it gets busier
+- No report is produced, they have an internal audit to find out how well they are doing
+- They don’t know how many phone calls they get, emails are easier to track
+
+
 ## User opportunities
