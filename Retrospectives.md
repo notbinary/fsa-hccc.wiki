@@ -19,7 +19,6 @@ No formal sprint retrospective was help this week due to the absence of both of 
 - Scheduling agile ceremonies could have been completed a bit faster
 
 ## Sprint 2 (09/03/20202 - 13/03/2020)
+You can view the output of the sprint retrospective here (covering sprints 1 and 2 now the FSA members of the Discovery team are back from training)
 
-### Happy
-
-### Sad
+![Uploaded file](uploads/FSA_Helpline_and_Customer_Contact_Sprint_1__2_retrospective.png)
