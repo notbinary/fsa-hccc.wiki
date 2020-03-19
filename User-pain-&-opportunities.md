@@ -45,11 +45,41 @@ As a result of this, there is a perception that some enquiries take longer to re
 - Extra work created as a result of departments not always confirming when a customer enquiry has been responded to
 - Helpline enquiries are dealt with as they come in, they are not logged anywhere by comms - 2-3% of work time is used to deal with Helpline enquiries
 - Comms can work remotely as they are geographically spread and they communicate via Skype and Teams
-
 - Enquiry via FSA Comms inbox → allocate to a team member → respond or refer to the correct person/team
 - Email correspondence as it gives time to respond to the query thoughtfully
 - There is no fixed timeframe for responding to an enquiry from the Helpline as it isn’t urgent priority but they do respond to the media within a few hours
 - If a journalist gets in touch via the Helpline then it is prioritised as journalists give you a deadline
+
+
+## National Food Crime Unit Bureau (NFCU)
+
+- The bureau gathers intelligence on food crime via a web form and telephone number and email inbox
+Manage referrals that come through crime confidential
+- Calls on food crime confidential line is around 60-70 calls pers month and predominantly from Scotland
+- 20 team members and 5 pick up phone calls
+- NFCU advertise their phone number separately on a different part of the FSA and at exhibitions and the same number is routed out from IVR option 3 too so there is no clear indication of which path callers are coming in from (direct or IVR)
+- Have contact with Helpline around 3 or 4 times each week depending on what comes in (emails from helpline)
+- Food Crime Confidential Line calls are usually not for the NFCU and require referring
+- Approx. 95% are not for NFCU - a large volume of phone calls are not for the team (e.g. business displaying incorrect food hygiene rating, which should be directed to  a LA or calls from people looking for other departments within the FSA)
+- High volume of web forms received e.g. received 40 on a Monday morning with only 2 being relevant to NFCU, most require forwarding to the correct team
+- It is possible to work from home but only when the FSA allow
+- Most enquiries are from consumers (est. 90-95%) some are received from businesses (est. 5%) and they do receive enquiries from local authorities or the police but not often (est. up to 5%)
+- Providing an LA number for a consumer only takes a few minutes, unless the team is unable to find their telephone number as many LA’s do not advertise their telephone numbers which takes time off of the call to research and find the correct contact telephone number
+- Customers sometimes prefer a phone number rather than an email address or web form
+- Enquiries are logged on paper and kept in a binder if its not for NFCU i.e.not a food crime)
+- If it is for NFCU then it is added to Clue 
+- Clue is an intelligence and case management database where they can attach photos,emails, add case notes
+- Clue was implemented in July 2019
+- Data is held in Clue for 7 years
+- Data from Clue can be shared with police intelligence systems so consideration is needed regarding what is captured 
+- Clue is the core system used within the unit as well as Outlook and the telephony system
+- Paper logs are never destroyed but are stored in a secure cupboard, this is an enhancement because nothing was recorded previously
+- Clue is good because you can keep track of everything and everyone can see it
+- Logistic reasons for paper logging - the binder it sits in the open plan office and everyone has access to it i.e. to check previous enquiries / contacts
+- Currently getting irrelevant calls that could be filtered out earlier
+- Would help to be able to divert a customer to the right team or IVR option so that the customer does not have to ring off and call back
+- Only reporting done is statutory reporting relating to volume of whistleblowers each quarter
+- There is no internal reporting done
 
 
 ## Northern Ireland - Head of Comms
