@@ -1,8 +1,3 @@
-Asset name            | Description                                   | System(s)         | Notes
---------------------- | --------------------------------------------- | ----------------- | -------------------------
-... | ... | ... | ... | 
-
-
 
 **Number of requests each month:**
 Year   Month No
