@@ -28,6 +28,7 @@
 - [User needs](User-needs)
 - [User journey map](User-journey-map)
 - [User pain & opportunities](User-pain-&-opportunities)
+- [Participant feedback](Participant-feedback)
 
 **Operations**
 - [Volumes & metrics](Volumes-&-metrics)
