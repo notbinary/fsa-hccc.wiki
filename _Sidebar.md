@@ -40,6 +40,7 @@
 - [Technology assets](Technology-assets)
 - [Common components](Common-components)
 - [Technology pain & opportunities](Technology-pain-&-opportunities)
+- [Technical Recommendations](Technical-Recommendations)
 
 **Data**
 - [Data assets](Data-assets)
