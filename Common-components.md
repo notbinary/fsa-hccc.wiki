@@ -8,6 +8,12 @@ As mentioned in the user research section it happens that Helpline agents keep a
 [K2](help.k2.com) is the current system Helpline England uses to record and treat enquiries. It has been used for about 2 years so far. 
 An example of usage is: On a weekly basis a spreadsheet of calls that have been open for 10 days or more since the initial call are sent to respective departments using SQL Server Reporting Services (SSRS) (reporting tool over the top of SQL tables that K2 writes to) copied to the help desk.
 In terms of usage England Helpline are the primary users of this tool. The policy team for example is not using K2, nor the other regions.
+K2 is used in WATOK but it is a different interface and different database.
+Accessibility
+Anyone who has an FSA account could have access to K2 and therefore close the assigned to them cases. The helpline team does not need to chase these teams as the responsibility for the query goes to the assigned team.
+
+Business continuity, both for phone and emails, needs to be assured in situations like today where it is advised to work from home to lower the employees health risks.
+
 It is important to note that K2 has more features, but that have not been implemented yet in the currently used K2 version within FSA. The team that originally implemented the K2 system has moved into another department and priorities of this department were different than the K2 system.
 
 ### Power BI
