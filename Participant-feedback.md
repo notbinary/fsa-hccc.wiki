@@ -121,3 +121,27 @@ Manage referrals that come through crime confidential
 - Sometimes callers wait a while for their call to be answered
 - Consumers are selecting the incorrect IVR option
 - Team haven’t seen any MI information since the introduction of the new telephone number
+
+
+## Approvals Team
+
+- Approvals team deal with slaughterhouses, cutting plant, and offer admin support
+- Correspondence is via email and emails are deleted annually
+- General correspondence is not usually recorded
+- Set up Approval files on Wisdom
+- Approvals are recorded on Approved Premises Management system (APMS) - an app on K2
+- Log Approval enquiries on spreadsheets, but they are aware that everyone else is moving to PowerBI but realise this does not link to their spreadsheets as well as it would like to K2
+- In order to report on areas such as how many cases have not been actioned, they filter the Excel spreadsheet
+- Receive lots of phone calls from customers asking if they need approvals
+- FSA handle meat based approvals while LAs handle fisheries and dairy approvals - consumers do not know this, the demarcation is not clear
+
+- FSA website is not the easiest to navigate
+- Sometimes LAs don't respond to emails and you can’t find a telephone number for them
+- IVR is not very clear for members of the public - it was put in place with no obvious testing carried out
+- Team used to get a lot of emails chasing for responses to queries that they had already responded, but this got better for the last 3 weeks
+- If a query is not for them they forward it to the relevant team and copy the Helpline into the email, but the Helpline will still contact them chasing an answer
+- Helpline doesn’t always know who the caller needs to speak with and sometimes pass calls to the Approvals team when they shouldn’t
+- Helpline should have more understanding of different departments
+- Even for specialist teams iti is difficult to find out who does what in an agency
+- System called DELVE is clunky and does not work very well - you can only search by a name and not a job title, it's hard to find contact details if you don’t know the person’s name (it is linked to ITRENT - HR record)
+- Ad hoc enquiries should be easily searchable in case they come across something like that again, keyword search would be ideal
