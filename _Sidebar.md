@@ -7,7 +7,7 @@
 - [Principles](Principles)
 - [Working open](Working-open)
 - [Week notes](Week-notes)
-- [Show & tells](Show-&-tells)
+- [Show & tells](Show-&-Tells-(Helpline-&-Customer-Contact))
 - [Retrospectives](Retrospectives)
 - [Recommendations](Recommendations)
 - [Moving to Alpha](Moving-to-alpha)
