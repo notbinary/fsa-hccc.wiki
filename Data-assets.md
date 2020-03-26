@@ -1,3 +1,34 @@
+Data gathered through the queries
+
+Contact information
+- title, initial, first name, surname, company name
+- telephone number
+- email address
+- address
+- post code
+ 
+Enquiry information
+- enquiry type
+- enquiry reason
+- enquiry description
+- team enquiry is assigned to
+- enquiry response 
+- Enquiry status
+ 
+Operational/Analytical information
+- service level adherence (i.e. responded to within / outside 20 days)
+- telephony data (total calls received, calls answered, % of calls answered & abandoned, % of calls answered within xx seconds...)
+- email data (total emails received, by whom - which department which agent, how long it takes to solve a query, % of redirected enquiries to different departments...)
+- total enquiries received yesterday / last week / last month / last year
+- total open enquiries
+- total in progress enquiries
+- enquiries handled by user
+- total volume of escalations
+- FCR (first contact resolution) rate 
+- Type of queries in a more granular approach
+
+
+
 Through this discovery it has been shared the Performance in Correspondence with public 
 
 "The FSA does not centrally record all incoming and outgoing correspondence and contact with members of the public. Contact details for FSA business areas are available on the FSA website for members of the public and food businesses to contact directly. During 2018, the FSA’s general enquiries helpline handled 2,592 emails and 10,234 phone calls from members of the public. Additionally, FSA Private Office officials managed 252 items of correspondence, including items sent by members of the public to Ministers, the FSA Chair, FSA Chief Executive or other, replying to 86.7% within target."
