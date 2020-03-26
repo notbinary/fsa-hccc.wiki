@@ -22,7 +22,6 @@
 
 **Policy & legislation**
 - [Legislation overview](Legislation-overview)
-- [Policy overview](Policy-overview)
 
 **Users**
 - [User needs](User-needs)
@@ -33,7 +32,6 @@
 **Operations**
 - [Volumes & metrics](Volumes-&-metrics)
 - [Service process](Service-process)
-- [Service capabilities](Service-capabilities)
 - [Operations pain & opportunities](Operations-pain-&-opportunities)
 
 **Technology**
@@ -41,11 +39,9 @@
 - [Technology assets](Technology-assets)
 - [Common components](Common-components)
 - [Technology pain & opportunities](Technology-pain-&-opportunities)
-- [Technical Recommendations](Technical-Recommendations)
 
 **Data**
 - [Data assets](Data-assets)
-- [Data flow](Data-flow)
 - [Privacy Impact Assessment](Privacy-impact-assessment)
 - [Data pain & opportunities](Data-pain-&-opportunities)
 
