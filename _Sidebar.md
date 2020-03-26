@@ -15,8 +15,6 @@
 **Service**
 - [Service overview](Service-overview)
 - [Service context](Service-context)
-- [Governance overview](Governance-overview)
-- [Mission, vision & goals](Mission,-vision-&-goals)
 - [Service experience blueprint](Service-experience-blueprint)
 - [Service pain & opportunities](Service-pain-&-opportunities)
 
