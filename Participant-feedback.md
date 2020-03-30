@@ -166,3 +166,38 @@ Manage referrals that come through crime confidential
 - For reporting on FOI and Complaints they use Excel tracker spreadsheets which is updated regularly throughout the enquiry lifecycle. 
 - Whilst the enquiry is open, material is held in an Outlook folder (for shared team access)
 - Once resolved, the documentation is moved to Wisdom (archive)
+
+
+## Transactions Team (York)
+
+- Each individual does a shift of 2 - 3 hours 
+- Helpline is ‘open’ alongside their work “If the phone rings we pick it up”
+- Only answer the phone, do not deal with emails
+- “In a four hour shift I’ll take 3 or 4 calls, it's not a lot”
+- “At busy times it may be up to a dozen within the same time period, its dependent on what’s happening out in the wider world”
+- Work from home 50% of the time and do not take helpline calls when working from home
+- “We now take calls on our mobiles”
+- “We’re on the hunt group which directs calls to our mobiles”
+- Need to balance Helpline work with their day-to-day job so it can be challenging to stay on top of emails from the team leaders
+- Most calls aren’t for the FSA and the ones that are, the team aren’t equipped to answer it
+- Spend time fielding enquiries that shouldn’t be coming in to the FSA
+- “A lot of people don’t want to email someone, they want to speak to someone on the phone
+- On average it takes around 10 mins to deal with an enquiry but can vary up or down: spend a couple of minutes on call → add info to K2 → find out who to email
+- Starting to recognise familiar enquiries so enquiries can be passed on faster now
+- The team have been taking calls since first week of February and were told “this is what you’re doing” but weren’t trained
+- Example: Team didn’t know that the information being added to K2 isn’t sent to anyone. When you select a team, that team does not pick it up or see those enquiries. The team initially thought that K2 sent an email automatically when in fact they needed to send an email and were left wondering why they were not get any responses.
+- “K2 doesn’t do anything”
+- The intention is that this team just answer calls and direct them to the right team, rather than being expected to answer or resolve enquiries
+- “The turnaround time is unacceptable” - 20 days
+- “Nothing is set in stone for emergency calls or enquiries that need to be resolved much faster” (although I’d raise it off my own back if it happened)
+- “Trial and error” to find who to pass an enquiry on to - could possibly use Delve, but nothing really exists to determine who the caller's need to speak with
+- Subject areas crossover which makes it more difficult to determine where to pass an enquiry to
+- Example 1: Black garlic was for novel foods but team didn’t know this 
+- Example 2: Took a call from somebody wanting to import and passed it to the  imports team but it was actually for the food policy team
+- “If you’re a general member of the public then it [IVR] isn’t that easy to follow”
+- The team have had one meeting with the Helpline team - need more support as the London team may be more likely to know the answer to queries
+- Only speak with team leaders about a specific issue if they need help to resolve it
+- Pre-typed script is outdated - only found out when they were referring information over. 
+- Example: This happened when the script previously had the gsi.gov.uk email addresses which were no longer being used but the team gave it out as it was on the script
+- Nobody knows whose role it is to keep information up-to-date “its guess work”
+- No stats or reports are provided to the team but there are sometimes emails that provide some information such as a reduction in call volumes but no detailed information
