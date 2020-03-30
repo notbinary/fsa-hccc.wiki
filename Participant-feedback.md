@@ -201,3 +201,22 @@ Manage referrals that come through crime confidential
 - Example: This happened when the script previously had the gsi.gov.uk email addresses which were no longer being used but the team gave it out as it was on the script
 - Nobody knows whose role it is to keep information up-to-date “its guess work”
 - No stats or reports are provided to the team but there are sometimes emails that provide some information such as a reduction in call volumes but no detailed information
+
+
+## Welfare of Animals at the Time of Killing (WATOK)
+
+- Welfare of Animals at the Time of Killing
+- Falls under transactions team - only one person does it but people are rotated around every 6 months (rotation is put in place to ensure variety of exposure for their job)
+- Do not receive a lot of mails, but mainly receive phone calls on a daily basis
+- Mostly chasing and not so many new enquiries
+- WATOK doesn’t have much of a relationship with the Helpline
+- Emails come through the Helpline generally, then the enquiry is forwarded to WATOK
+- Ideally they would prefer queries to be coming through forms
+- Watok has its own separate number which is not easy to find by a member of the public though it is public facing
+- (Number is on gov.uk and on the forms --> Forms are with various Other Government Departments (OGDs) on gov.uk --> Forms are public facing)
+- Online application form (their number could be found there only, their phone is difficult to find)
+- KPI is 20 days for licences to be registered/completed and any queries to be answered to
+- Usually queries are dealt with within 5-6 days
+- Use K2 system to log and upload licences but it is not the same interface as the Helpline England
+- This K2 system backend is stored in another database than the helpline one
+- Team can search by the ID number of the enquirer
