@@ -24,6 +24,8 @@
 **Users**
 - [User needs](User-needs)
 - [User journey map](User-journey-map)
+- [User groups](User-groups)
+- [User research learnings](User-research-learnings)
 - [Participant feedback](Participant-feedback)
 
 **Operations**
