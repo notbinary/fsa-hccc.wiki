@@ -145,3 +145,24 @@ Manage referrals that come through crime confidential
 - Even for specialist teams iti is difficult to find out who does what in an agency
 - System called DELVE is clunky and does not work very well - you can only search by a name and not a job title, it's hard to find contact details if you don’t know the person’s name (it is linked to ITRENT - HR record)
 - Ad hoc enquiries should be easily searchable in case they come across something like that again, keyword search would be ideal
+
+
+## Freedom of Information Request, Complaints and Transparency (FCT)
+
+- FCT team deals with Freedom of Information (FOI) requests, complaints, internal whistleblowing, counter fraud and bribery
+- FCT are not an option on the IVR phone lines
+- Entire team works from home
+- Recently launched a web form - navigate to https://www.food.gov.uk/contact/consumers/feedback then choose “complaints and comments about the FSA”
+- Better information capture from a web form means complaint information is captured upfront and the team can provide a better service
+- Since the introduction of the webform, less traffic is received that shouldn’t be but when it isn’t for them, the information is forwarded to the Helpline team shared inbox 
+- FCT are the only team that said they forward enquiries to the Helpline but this doesn’t happen frequently - less than 3% (in the single figures each week)
+- Helpline rarely reach out to them for help with an enquiry
+- There used to be around 15-20,000 enquiries per year that were answered that was meant to be for LAs, mostly under the “report a food problem” category
+- FCT receive around 1350 Helpline related requests per year
+- Good communication between FCT and the Helpline and a productive relationship
+- There have been significant improvements under new team leadership
+- “I think at times, there are members of the team who could think more practically rather than thinking about getting rid of this email as quickly as I can”
+
+- For reporting on FOI and Complaints they use Excel tracker spreadsheets which is updated regularly throughout the enquiry lifecycle. 
+- Whilst the enquiry is open, material is held in an Outlook folder (for shared team access)
+- Once resolved, the documentation is moved to Wisdom (archive)
