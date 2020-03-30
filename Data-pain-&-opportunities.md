@@ -3,7 +3,7 @@
 Currently as shows in the user research discovery sections, different helpline teams collect different information from the enquirer. It is important to follow a formal guideline to identify what information can and cannot be collected as well as to recognise sensitive information for security and data privacy reasons.
 
 ## Opportunity
-It is fortunate that these guidelines are largely available across other government departments and can simply be reused within the FSA. {ADD}
+It is fortunate that these guidelines are largely available across other government departments and can simply be reused within the FSA. A [Framework](https://www.gov.uk/guidance/data-collection-framework) has even been created to facilitate that. 
 
 # Data storage
 ## Pain
