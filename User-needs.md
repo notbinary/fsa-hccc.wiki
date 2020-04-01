@@ -14,5 +14,6 @@
 - When teams respond to an enquiry the helpline need to know it has been done so that time is not spent chasing
 - Helpline need to know who to go to specifically with an enquiry so that it can be dealt with quickly and efficiently
 - Need to be prepared with responses for incidents that generate hysteria so that time is not spent chasing teams for a response
+- Need support teams to take phone calls from the Helpline so that enquiries can be dealt with quickly and efficiently through conversation
 - Need to know what to do when teams are not available to take calls so that the service is maintained and customers are satisfied
 - Need to know how to deal with emergency enquiries
