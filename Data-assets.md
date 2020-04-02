@@ -40,6 +40,10 @@ Some of the archived Parliamentary Questions could be found on https://www.parli
 Data graph
 ![Uploaded file](uploads/Screenshot_2020-03-25_at_16.38.44.png)
 
+![Uploaded file](uploads/Screenshot_2020-04-02_at_16.19.26.png)
+![Uploaded file](uploads/Screenshot_2020-04-01_at_15.03.55.png)
+[Uploaded file](uploads/K2_HelpLineData_20200401_2.xlsx)
+
 Data assets
 **Number of requests each month:**
 Year   Month No
