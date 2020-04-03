@@ -1,7 +1,8 @@
 ## User Needs
 
 ### Top User Needs
-![Uploaded file](uploads/Screen_Shot_2020-04-03_at_14.36.22.png)
+
+![Uploaded file](uploads/Screen_Shot_2020-04-03_at_14.38.39.png)
 
 ### Systems, Technology and Data
 - Enquiries need to be managed from beginning to end in a single tool, regardless of the channel used, so that teams have a single view of a customer’s enquiry and do not have to jump between different systems or miss crucial messages
