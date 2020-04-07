@@ -16,3 +16,6 @@ Existing technology that would enable the delivery of the service
 Underlying data the service would run on
 
 By the end of the Discovery, we will be in a position to decide which ideas will be taken forward to an Alpha phase, if it is recommended to progresses that far.
+
+## Discovery Limitations
+It should be noted that this Discovery was focussed on internal users (i.e. members of the Helpline team along with other, specialist support teams within the FSA) as due to GDPR legislation there was not enough time to include external users during the 5 weeks we had. When considering any future transformation of the service the FSA should gather feedback from external consumers of the service (consumers, FBO's) in order to ensure that any future iteration of the service meets with all user needs and maximises investment made in doing so.
