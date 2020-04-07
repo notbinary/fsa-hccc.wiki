@@ -11,6 +11,7 @@
 - [Retrospectives](Retrospectives)
 - [Recommendations](Recommendations)
 - [Moving to Alpha](Moving-to-alpha)
+- [Benefits-of-cloud-technology-for-service---contact-centre-operations](Benefits of Cloud Technology)
 
 **Service**
 - [Service overview](Service-overview)
