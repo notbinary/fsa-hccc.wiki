@@ -35,13 +35,13 @@ Emails are managed via a shared inbox which the entire Helpline team have access
 
 ## Policy & legislation
 
-The predominant consideration relates to GDPR compliance. SAs we understand it, there is currently no process for reviewing and deleting customer data.
+The predominant consideration relates to GDPR compliance. We requested evidence of compliance from the data team,  however, due to resource issues within the team information was not forthcoming before the Discovery concluded.
 
 [Read more...](Legislation-overview)
 
 ## Users
 
-The main users of the service are;
+The users of the service are below, however, due to GDPR compliance issues it was not possible to speak with external users as the time required to put the necessary compliance in place was not achievable during the 5 weeks we had. For further information on this, please speak to Rachel Growden.
 
 - consumers 
 - food business owners (FBO's)
@@ -63,9 +63,9 @@ When enquiries are passed from the Helpline team to any of the support teams, co
 
 The main technology used for the provision of the Helpline service includes;
 
-- office telephone system
+- Avaya telephony system
 - K2 (for enquiry logging, reports & reminders)
-- Outlook (a shared inbox managed by the Helpline team which correlates to the contact email address provided on the FSA website
+- MS Outlook (a shared inbox managed by the Helpline team which correlates to the contact email address provided on the FSA website
 
 [Read more...](Technology-overview)
 
@@ -78,9 +78,3 @@ Regardless of channel, the following data is captured when an enquiry is receive
 - Enquiry resolution details (e.g. policy information)
 
 [Read more...](Data-assets)
-
-## Recommendations
-
-[Insert a brief overview of the recommended next steps as a result of the discovery]
-
-[Read more...](Recommendations)
