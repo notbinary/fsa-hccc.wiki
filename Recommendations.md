@@ -1,5 +1,5 @@
 # Introduction
-The current technology landscape, business processes and data / MI challenges are reminiscent of the way contact centres operated 15-20 years ago. If the FSA are serious about providing consistent and high standards of customer service, which we believe they are based on the stakeholders we have engaged with the as well as the feedback gathered, the following recommendations will help to put the foundations in place whilst also allowing the FSA to plan for future iterations of the service.
+The current technology landscape, business processes and data / MI challenges are reminiscent of the way service based organisations ran contact centres 15-20 years ago. If the FSA are serious about providing consistent and high standards of customer service, which we believe they are based on the stakeholders we have engaged with the as well as the feedback gathered, the following recommendations will help to put the foundations in place whilst also allowing the FSA to plan for future iterations of the service.
 
 # Technology
 ## **Replace the existing Avaya telephony system**
