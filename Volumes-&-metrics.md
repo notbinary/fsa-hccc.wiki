@@ -1,4 +1,4 @@
-Key volumes and metrics for the Helpline service include;
+Key volumes and metrics for the Helpline service identified during the Discovery are detailed below. It should be noted that a lack of data - symptomatic of fragmented technology that does not support the delivery of the Helpline Service - means we have been unable to provide more comprehensive information in this section, with examples of missing data including core telephony & operational information, agent and team performance & customer satisfaction measures. 
 
 **Overall enquiry volumes**
 - Average enquiry volumes are approx. 10.5-12.5k per annum
