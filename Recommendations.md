@@ -1,5 +1,6 @@
 # Technology
 **Replace the existing Avaya telephony system**
+
 A modern, cloud based telephony platform will provide the following business critical capabilities not provided or configured on the current Avaya platform;
 
 - Ability to configure remotely (call routing, invocation of emergency closures)
@@ -17,6 +18,7 @@ In line with this, we recommend the FSA expands the existing requirements to inc
 
 # Data
 **Define the underlying data needed to deliver an effective Helpline service**
+
 Defining the core underlying data model will be key to supporting day to day operations as well as providing richer MI. We have established three key elements that we believe will support the delivery of high quality service as well as rich MI. Although not exhaustive, the following provides a foundation on which the FSA can refine as part of expanding the current Helpline Service requirements;
 
 **Contact information**
