@@ -12,6 +12,7 @@
 - [Recommendations](Recommendations)
 - [Moving to Alpha](Moving-to-alpha)
 - [Benefits of cloud technology for contact centre operations](Benefits-of-cloud-technology-for-contact-centre-operations)
+- [Discovery Service Assessment](Discovery-Service-Assessment)
 
 **Service**
 - [Service overview](Service-overview)
