@@ -9,7 +9,7 @@ A modern, cloud based telephony platform will provide the following business cri
 
 This does not prevent the continued iteration of the IVR options recently implemented as the set of options in use at the time of migration will simply be configured on the new telephony platform of choice.
 
-**Introduction of a “lite” enquiry management system**
+# **Introduction of a “lite” enquiry management system**
 The introduction of a lightweight CRM or enquiry management system for the Helpline team as well as other specialist support teams will provide a number of benefits. It goes without saying that whichever solution is decided upon that it should be cloud based to support remote working and include the provision of API's to support integration with the telephony platform, Power BI and any other requisite line of business systems. It will master Helpline contact and enquiry data with information recorded in a single place. From a business process perspective this will reduce waste & inefficiency by providing a unified user interface for teams to work from - mitigating all current manual workarounds and tasks - whilst also supporting better collaboration between teams by providing a quicker and easier way to share enquiry information. Additionally, most modern platforms provide inbuilt tools that can be configured to support SLA monitoring and escalations - again, all within a single tool which is not currently the case - with key benefits being reduced time for enquiry resolution, improved first contact resolution (FCR) and higher levels of customer satisfaction.
 
 When considering the future state of the Helpline Service, a modern CRM / Enquiry management system will support the integration of digital service channels, all within the single user interface.
@@ -17,7 +17,7 @@ When considering the future state of the Helpline Service, a modern CRM / Enquir
 In line with this, we recommend the FSA expands the existing requirements to include both current and future needs, focusing on user needs, functional capabilities & MI / data requirements. Whilst the future state of the Helpline Service has not yet been clearly defined, including high level functional capabilities such as the ability to support digital service channels such as web chat, social customer service etc, will provide a degree of future proofing when choosing a solution.
 
 # Data
-**Define the underlying data needed to deliver an effective Helpline service**
+# **Define the underlying data needed to deliver an effective Helpline service**
 
 Defining the core underlying data model will be key to supporting day to day operations as well as providing richer MI. We have established three key elements that we believe will support the delivery of high quality service as well as rich MI. Although not exhaustive, the following provides a foundation on which the FSA can refine as part of expanding the current Helpline Service requirements;
 
@@ -54,7 +54,7 @@ Defining the core underlying data model will be key to supporting day to day ope
 
 Consolidation of customer and enquiry data into a single application will support faster and easier production of MI because a modern CRM / Enquiry Management solution will provide easy access to data through API's which your existing data visualisation tool (PowerBI) can leverage.
 
-**Consider future data needs**
+# **Consider future data needs**
 The above is really about putting the data and reporting foundations in place so that the FSA can use MI to determine how well the Helpline Service is operating and take appropriate, corrective action where needed to ensure a consistently high level of service is provided to its customers. Looking forward, the FSA should consider how you can use Helpline Service data to proactively manage the service and drive enhancements. Some examples that are commonly considered across service organisations includes the mitigation of repeat contacts, proactive issue identification and resolution, resource planning & contact deflection / self service).
 
 # GDPR
