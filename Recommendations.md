@@ -64,7 +64,9 @@ The Helpline & Customer Contact Squad have reached out to the data team for evid
 
 Related to this are the FSA's retention schedules which can be found here http://fsahome/how/info/Documents/corporateretentionschedules2.0.pdf
 
-The final report presented during playback on Monday 6th April is available here; [Uploaded file](uploads/Helpline__Customer_Contact_Final_Report_V1.3.pdf)
+# Final Report
+**The final report presented during playback on Monday 6th April is available here**; [Uploaded file](uploads/Helpline__Customer_Contact_Final_Report_V1.3.pdf)
 
+# Lightweight Enquiry Management solutions
 In the report and during discussions we recommend the introduction of a lightweight solution for the management of enquiries. A list of those can be viewed here https://www.capterra.com/contact-management-software/
 
