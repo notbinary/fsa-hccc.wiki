@@ -1,1 +1,3 @@
+Here is an overview of the users included in workshops and interviews during this Discovery. Notable exceptions include consumers of the Helpline Service (consumers and FBO's); although the team had every intention of gathering feedback from external users it was not possible during the available time frames due to GDPR constraints (for more information on this, please speak to Rachel Growden).
+
 ![Uploaded file](uploads/Screen_Shot_2020-03-30_at_12.00.31.png)
