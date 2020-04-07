@@ -1,5 +1,5 @@
 # Technology
-**Replace the existing Avaya telephony system**
+# **Replace the existing Avaya telephony system**
 
 A modern, cloud based telephony platform will provide the following business critical capabilities not provided or configured on the current Avaya platform;
 
